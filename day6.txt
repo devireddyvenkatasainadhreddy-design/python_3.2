@@ -1,0 +1,509 @@
+####################################   19/12/2026  ##################################################
+####################################  Task  #########################################################
+n = 5
+
+for i in range(n):
+    for j in range(9):
+        if j >= 4-i and j <= 4+i:
+            print("A", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+
+for i in range(3):
+    for j in range(9):
+        if j == 2 or j == 6:
+            print("A", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+
+for j in range(9):
+    print("A", end=" ")
+
+output:-
+        A     
+      A A A
+    A A A A A
+  A A A A A A A
+A A A A A A A A A
+    A       A
+    A       A
+    A       A
+A A A A A A A A A
+========================================================================================================================
+def welcome():
+    print("welcome to python class")
+welcome()
+welcome()
+welcome()
+welcome()
+
+output:-
+welcome to python class
+welcome to python class
+welcome to python class
+welcome to python class
+======================================================================================================================
+def add():
+    a=10
+    b=20
+    c=a+b
+    print("Addition:",c)
+add()
+
+output:-
+Addition: 30
+==============================================================================================================
+def math():
+    a=10
+    b=20
+    print("Addition:",a+b)
+    print("Subtract:",a-b)
+    print("Multiplication:",a*b)
+    print("Division:",a/b)
+math()
+
+output:-
+Addition: 30
+Subtract: -10
+Multiplication: 200
+Division: 0.5
+===============================================================================================================
+def check_number():
+    num = int(input("Enter a number:"))
+    if num % 2==0:
+        print("Even number")
+    else:
+        print("odd number")
+check_number()
+check_number()
+
+output:-
+Enter a number:40
+Even number
+Enter a number:39
+odd number
+=============================================================================================================
+def greet(name):
+    print("Good Morning", name)                        parameter
+greet("viha")                    
+greet("sai")
+
+output:-
+Good Morning viha
+Good Morning sai
+===============================================================================================================
+def add(a,b):
+    result=a+b 
+    print("addition:",result)
+add(10,20)
+add(50,60)
+
+output:-
+addition: 30
+addition: 110
+==================================================================================================================
+def student(name, marks):
+    print("student name:", name)
+    print("student marks", marks)
+student("viha", 99)
+student("sai", 90)
+
+output:-
+student name: viha
+student marks 99
+student name: sai
+student marks 90
+# =================================================================================================================
+def add(a,b):
+    print(a + b)                               fuction displays only answer but not return function
+result=add(10,20)                                    
+print("result:", result)
+
+output:-
+30
+result: None
+===============================================================================================================
+def add(a,b):
+    return a + b
+result=add(10,20)                                   
+print("result:", result)
+
+output:-
+result: 30
+=====================================================================================================================
+def square(a):
+    return a * a                                squaring  
+result=square(10)                                   
+print("result:", result)
+print("result:",result-60)
+
+output:-
+result: 100
+result: 40
+=================================================================================================================
+#####################################  Default Argument  ##########################################################
+def greet(name = "student"):
+    print("hello", name)
+greet()
+greet("viha")
+greet("sai")
+
+output:-
+hello student
+hello viha
+hello sai
+===================================================================================================================         
+def greet(age = int(input("enter age:"))):
+    print("my age is:", age)
+greet()
+
+output:-
+enter age:21
+my age is: 21
+=======================================================================================================================
+def a(name,age,marks):
+       print("name:",name)
+       print("age:",age)                                 keywords argument
+       print("marks:",marks)
+a(marks=90,name="viha", age=21)
+
+output:-
+name: viha
+age: 21
+marks: 90
+=====================================================================================================================
+##############################################   *args   ###########################################################
+def add(*number):
+    print(number)                            it stores in tuples
+add(3,40,57)
+
+output:-
+(3, 40, 57)
+===============================================================================================================
+def add(*number):
+    print(number[1])                          
+add(3,40,57)
+
+output:-
+40
+================================================================================================================
+def add(*number):
+    for i in range(0, len(number)):
+        print(number[i])                        
+add(3,40,57)
+
+output:-
+3
+40
+57
+===================================================================================================================
+def avg(*marks):
+    total=0
+    av=0
+    for i in range(0,len(marks)):
+        total=total+marks[i]
+    av=total/len(marks)
+    print(av)
+    return av
+avg(80,90,95,86,76)
+
+output:-
+85.4
+
+    (or)
+
+def average(*marks):
+    total=0
+    for mark in marks:
+        total+= mark
+    avg=total/len(marks)
+    return avg
+print("average:", average(80,90,95,86,76))
+
+output:-
+average: 85.4
+===================================================================================================================
+#######################################   **kwargs   #########################################################
+def student(**kwargs):
+    print(kwargs)
+student(name="viha",age=21,marks=99,city="cpt",course="python")
+
+output:-
+{'name': 'viha', 'age': 21, 'marks': 99, 'city': 'cpt', 'course': 'python'}
+===============================================================================================================
+def student(**kwargs):
+    print("name:", kwargs["name"])
+    print("age:",kwargs["age"])
+    print("marks:",kwargs["marks"])
+student(name="viha",age=21,marks=99,city="cpt",course="python")
+
+output:-
+name: viha
+age: 21
+marks: 99
+============================================================================================================
+def student(**kwargs):
+    for key,value in kwargs.items():
+        print(key ,":", value)
+student(name="viha",age=21,marks=99,city="cpt",course="python")
+
+output:-
+name : viha
+age : 21
+marks : 99
+city : cpt
+course : python
+=============================================================================================================
+def a(**kwargs):
+    total=0
+    for key,value in kwargs.items():                              bill code
+        print(key,":",value)
+        total+=value
+    print("======================")
+    print("Total:",total)
+    print("======================")
+a(computer=10000,mouse=2000,keyword=3000,cpu=6000)
+
+output:-
+computer : 10000
+mouse : 2000
+keyword : 3000
+cpu : 6000
+======================
+Total: 21000
+======================
+===============================================================================================================
+##############################################  Task  ########################################################
+n = 5
+for i in range(n):
+    for j in range(n * 2):
+        if j == i or j == (2 * n - 2 - i):
+            print("v", end="")
+        else:
+            print(" ", end="")
+    print()
+
+output:-
+v       v 
+ v     v  
+  v   v   
+   v v    
+    v 
+===============================================================================================================
+n = 5
+for i in range(n):
+    for j in range(n * 2):
+        if j == i or j == (2 * n - 2 - i):
+            print("*", end="")
+        else:
+            print(" ", end="")
+    print()
+
+output:-
+*       * 
+ *     *  
+  *   *   
+   * *    
+    * 
+==================================================================================================================
+n = 5
+for i in range(n):
+    for j in range(n * 2):
+        if j == i or j == (2 * n - 2 - i):
+            print("viha", end="")
+        else:
+            print(" ", end="  ")
+    print()
+
+output:-
+viha                     viha   
+   viha               viha      
+      viha         viha         
+         viha   viha            
+            viha 
+========================================================================================================================
+n = 5
+for i in range(n):
+    for j in range(n):
+        if i == 0 or i == 2 or i == 4 or j == 0:
+            print("E", end=" ")
+        else:
+            print(" ", end=" ")
+    print()
+
+output:-
+E E E E E 
+E         
+E E E E E 
+E         
+E E E E E
+==============================================================================================================
+##################################  Lambda  ##################################################################
+square=lambda num:num*num
+print(square(5))
+
+output:-
+25
+===============================================================================================================
+even=lambda num:num%2==0
+print(even(40))
+
+output:-
+True
+===================================================================================================================
+add = lambda a,b:a+b
+print(add(10,20))
+
+output:-
+30
+========================================================================================================================
+check = lambda num:"even" if num%2==0 else "odd"
+print(check(10))
+print(check(3))
+
+output:-
+even
+odd
+====================================================================================================
+largest=lambda a,b:"first number is largest" if a > b else "second number is largest"
+print(largest(39,40))
+
+output:-
+second number is largest
+======================================================================================================
+####################################  Built-In functions  #############################################
+####################################  
+number=[10,20,30,40,50]
+def add_five(num):
+    return num+5
+result=map(add_five,number)
+print(list(result))
+
+output:-
+[15, 25, 35, 45, 55]
+============================================================================================================
+number=[10,20,30,40,50]
+result=list(map(lambda x:x + 5,number))
+print(result)
+
+output:-
+[15, 25, 35, 45, 55]
+===========================================================================================================
+name=["viha","sai","pandu","chitty"]
+def uppercase(name):
+    return name.upper()
+result=map(uppercase,name)
+print(list(result))
+
+output:-
+['VIHA', 'SAI', 'PANDU', 'CHITTY']
+=========================================================================================================
+name=['VIHA', 'SAI', 'PANDU', 'CHITTY']
+def lowercase(name):
+    return name.lower()
+result=map(lowercase,name)
+print(list(result))
+
+output:-
+['viha', 'sai', 'pandu', 'chitty']
+=========================================================================================================
+####################################  Filter  ##########################################################
+number=[10,20,30,40,50]
+def check(num):
+    return num>25
+result=filter(check,number)
+print(list(result))
+
+output:-
+[30, 40, 50]
+==========================================================================================================
+number=[1,2,3,4,5]
+def check(num):
+    return num%2==0 
+result=filter(check,number)
+print(list(result))
+
+output:-
+[2, 4]
+=====================================================================================================
+number=[1,2,3,4,5]
+def check(num):
+    return num%2!=0 
+result=filter(check,number)
+print(list(result))
+
+output:-
+[1, 3, 5]
+===========================================================================================================
+number=[10,20,30,40,50,60,70]
+def check(num):
+    return num>40
+result=filter(check,number)
+print(list(result))
+
+output:-
+[50, 60, 70]
+==========================================================================================================
+###########################################  Zip  ######################################################
+names=["viha","sai","pandu","chitty"]
+marks=[99,94,92,90]
+result=list(zip(names,marks))
+print(result)
+
+output:-
+[('viha', 99), ('sai', 94), ('pandu', 92), ('chitty', 90)]
+=======================================================================================================
+names=["viha","sai","pandu","chitty"]
+marks=[99,94,92,90]
+age=[21,21,20,23]
+for names,marks,age in zip(names,age,marks):
+ print(names,marks,age)
+
+output:-
+viha 21 99
+sai 21 94
+pandu 20 92
+chitty 23 90
+==========================================================================================================
+##########################################   variable scope  ################################################
+x=100
+def display():
+    y=200
+    print(x)
+    print(y)
+display()
+print(x)
+
+output:-
+100  ------>global variable
+200  ------>local variable
+100  ------>global variable
+=================================================================================
+###############################  Model   ##############################################
+create a new file name 
+
+calculator.py -------> is the the file file name
+def add(a,b):
+    return a+b
+def sub(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+
+again create another new 
+
+main.py  -----------> another new File
+this  is imported from above file
+
+import calculator
+print(calculator.add(20,30))
+print(calculator.sub(20,30))
+print(calculator.mul(5,5))
+
+output:-
+50
+-10
+25
+===============================================================================================

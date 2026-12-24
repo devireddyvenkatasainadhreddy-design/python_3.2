@@ -1,0 +1,467 @@
+################################################  17/12/2026   #############################################
+################################################  Task   ###################################################
+for i in range(6,0,-1):
+   for j in range(i):
+       print(chr(65+j),end=" ")
+   print()
+
+output:-
+A B C D E F 
+A B C D E 
+A B C D 
+A B C 
+A B 
+A 
+
+=============================================================================================================
+for i in range(1,5):
+    for j in range(4):
+        print("python",end=" ")
+    print()
+
+output:-
+python python python python 
+python python python python 
+python python python python 
+python python python python 
+
+===============================================================================================================
+###################################################  List  ####################################################
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student)
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+===============================================================================================================
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student)
+student.append("sai")
+print(student)
+student.remove("Ravi")
+print(student)
+student.insert(2,"mahi")
+print(student)
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi', 'sai']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'sai']
+['Rahul', 'Arun', 'mahi', 'Ramu', 'Priya', 'sai']
+==================================================================================================================
+############################################   slicing   #######################################################
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student[4])
+fruits=["apple","banana","mango","orange","grape"]
+print(fruits[0])
+
+output:-
+Ravi
+apple
+==================================================================================================================
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student[-4])
+fruits=["apple","banana","mango","orange","grape"]
+print(fruits[-3])
+
+output:-
+Arun
+mango
+====================================================================================================================
+number=[10,20,30,40,50,60,70]
+print(number[0:4])
+print(number[4:])
+print(number[-5:])
+print(number[0:-3])
+print(number[-6:4])
+print(number[4::])
+print(number[::4])
+print(number[::-4])
+
+output:-
+[10, 20, 30, 40]
+[50, 60, 70]
+[30, 40, 50, 60, 70]
+[10, 20, 30, 40]
+[20, 30, 40]
+[50, 60, 70]
+[10, 50]
+[70, 30]
+=====================================================================================================================
+fruits=["apple","banana","mango","orange","grape"]
+fruits[0]="watermelon"                                           updating
+print(fruits)
+
+output:-
+['watermelon', 'banana', 'mango', 'orange', 'grape']
+======================================================================================================================
+fruits=["apple","banana","mango","orange","grape"]
+fruits[0::3]=["watermelon","guava"]                           updating a list using slicing                
+print(fruits)
+
+output:-
+['watermelon', 'banana', 'mango', 'guava', 'grape']
+=========================================================================================================================
+a=[]
+n=int(input("Enter a no.of students:"))
+for i in range(n):                                taking input from user and use for loop to print the list 
+    name=input("Enter name:")
+    a.append(name)
+print(a)
+
+output:-
+Enter name:viha
+Enter name:chitty
+Enter name:pandu
+['viha', 'chitty', 'pandu']
+
+=====================================================================================================================
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student)                                                 Deleting
+student.clear()
+print(student)
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+[]
+========================================================================================================================
+######################################### list methods  #############################################################
+#########################################  1.Append()  ##############################################################
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+print(student)
+student.append("sai")
+print(student)
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi', 'sai']
+=======================================================================================================================
+a = ["Rahul","Arun","Ramu","Priya","Ravi"]
+a.reverse()
+a.append("sai")
+a.reverse()
+print(a)
+
+output:-
+['sai', 'Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+====================================================================================================================
+############################################   2.insert()  ###########################################################
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+student.insert(2,"mahi")
+print(student)
+
+output:-
+['Rahul', 'Arun', 'mahi', 'Ramu', 'Priya', 'Ravi']
+===================================================================================================================
+student = [10,20,30,40]
+student.insert(2,50)
+print(student)
+
+output:-
+[10, 20, 50, 30, 40]
+====================================================================================================================
+#############################################  3.Extend()  ##########################################################3
+student = [10,20,30,40]
+student.extend([2,5])
+print(student)
+
+output:-
+[10, 20, 30, 40, 2, 5]
+===========================================================================================================
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+student.extend(["sai","mahi"])
+print(student)
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi', 'sai', 'mahi']
+==================================================================================================================
+##########################################  4.Remove()  ##########################################################
+num=[10,20,30,40]
+num.remove(30)
+print(num)
+
+output:-
+[10, 20, 40]
+===================================================================================================================
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+student.remove("Rahul")
+print(student)
+
+output:-
+['Arun', 'Ramu', 'Priya', 'Ravi']
+===================================================================================================================
+###############################################  5.Pop()   ######################################################
+student = ["Rahul","Arun","Ramu","Priya","Ravi"]
+a=student.pop()
+print(a)
+print(student)
+
+output:-
+Ravi
+['Rahul', 'Arun', 'Ramu', 'Priya']
+=====================================================================================================================
+num=[10,20,30,40]
+num.pop()
+print(num)
+
+output:-
+[10, 20, 30]
+=====================================================================================================================
+#######################################  6.Sort()  ###############################################################
+number=[50,20,40,70,30]
+number.sort()
+print(number)
+
+output:-
+[20, 30, 40, 50, 70]
+======================================================================================================================
+number=[50,20,40,70,30]
+number.sort(reverse=True)
+print(number)
+
+output:-
+[70, 50, 40, 30, 20]
+=====================================================================================================================
+name=['v','i','h','a']
+name.sort()
+print(name)
+name.sort(reverse=True)
+print(name)
+
+ouput:-
+['a', 'h', 'i', 'v']
+['v', 'i', 'h', 'a']
+===============================================================================================================
+#################################  Traversing list using list  #################################################
+a=["Rahul","Arun","Ramu","Priya","Ravi"]
+for name in a:
+    print(name)
+
+output:-
+Rahul
+Arun
+Ramu
+Priya
+Ravi
+================================================================================================================
+number=[10,20,30,40,50]
+for i in range(len(number)):
+ print(number[i])
+
+output:-
+10
+20
+30
+40
+50
+===================================================================================================================
+a=["Rahul","Arun","Ramu","Priya","Ravi"]
+i=0
+for i in a:
+    print(a)
+for i in range(0,len(a)):
+    print(a[i])
+
+output:-
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+['Rahul', 'Arun', 'Ramu', 'Priya', 'Ravi']
+Rahul
+Arun
+Ramu
+Priya
+Ravi
+================================================================================================================
+num=[10,20,30,40]
+i=0
+while i<len(num):
+    print(num[i])
+    i+=1
+
+output:-
+10
+20
+30
+40
+==================================================================================================================
+number=[10,20,30,40,50]
+total=0
+for num in number:
+   total=total+num
+print("Total:",total)
+
+output:-
+Total: 150
+===============================================================================================================
+numbers=[10,45,23,89,12]
+largest = numbers[0]
+for num in numbers:
+    if num > largest:
+        largest = num
+print("Largest:",largest)
+
+output:-
+Largest: 89
+===================================================================================================================
+numbers=[10,45,23,89,12]
+smallest = numbers[0]
+for num in numbers:
+    if num < smallest:
+        largest = num
+print("Smallest:",smallest)
+
+output:-
+Smallest: 10
+===================================================================================================================
+student=[
+    ["rahul",85,90],
+    ["Arun",75,80],
+    ["priya",95,84]
+]
+print(student[0])
+print(student[0][0])
+print(student[0][1])
+print(student[2][1])
+
+output:-
+['rahul', 85, 90]
+rahul
+85
+95
+================================================================================================================
+student=[
+    ["rahul",85,90],
+    ["Arun",75,80],
+    ["priya",95,84]
+]
+
+for std in student:
+    for value in std:
+        print(value,end=" ")
+    print()
+
+output:-
+rahul 85 90 
+Arun 75 80 
+priya 95 84 
+================================================================================================================
+li=[]
+for i in range(1,4):
+    li.append(int(input()))                read a list from user
+print(li)
+
+output:-
+10  
+20
+30
+[10, 20, 30]
+===============================================================================================================
+number=[]
+for i in range(1,6):
+    number.append(i)
+print(number)
+
+output:-
+[1, 2, 3, 4, 5]
+=======================================================================================================
+a=["Rahul","Arun","Ramu","Priya","Ravi"]
+search="Ramu"
+if search in a:
+        print(search,"item found")
+else:
+        print(search,"item not found")
+
+output:-
+Ramu item found
+===================================================================================================
+number=[1,2,3,4,5,6,7,8,9]
+even=[i for i in number if i%2==0]
+print(even)
+
+output:-
+[2, 4, 6, 8]
+=====================================================================================================
+a=[1,2,3,4,5,6,7,8,9]
+print(a.index(5))
+
+output:-
+4
+=====================================================================================================
+a=[1,2,3,4,5,6,7,8,9]
+print(a.index(5))
+print(a.count(5))
+
+output:-
+4
+1
+=====================================================================================================
+number=[10,20,10,30,20,40]
+unique=[]
+for num in number:
+    if num not in unique:
+        unique.append(num)
+print(unique)
+
+output:-
+[10, 20, 30, 40]
+==========================================================================================================
+a=[10,32,5,39,40,68,90,92]
+largest=smallest=a[0]
+for i in a:
+    if i > largest:
+        largest=i
+    if i < smallest:
+        smallest=i
+print("Smallest:",smallest)
+print("Largest:",largest)
+
+output:-
+Smallest: 5
+Largest: 92
+============================================================================================================
+a=[10,32,5,39,40,68,90,92]
+largest=float('-inf')
+second=float('-inf')
+for num in a:
+    if num > largest:
+        second=largest
+        largest=num
+    elif num != largest and num > second:
+          second=num
+print("Largest:",largest)
+print("Second:",second)
+
+output:-
+Largest: 92
+Second: 90
+====================================================================================================================
+str=input()
+j=""
+for i in str:
+    if ord(i)<90:                                seniors drive question
+        j+=chr(ord(i)+1)
+    elif ord(i)==90:
+        j+=chr(ord(i)-25)
+print(j)
+
+output:-
+ input- ABC     XYZ
+output- BCD     YZA
+====================================================================================================================
+number=[2,7,11,15]
+target=9
+for i in range(len(number)):
+    for j in range(i + 1,len(number)):        sum of two mumbers and leetcode 1st problem
+        if number[i]+number[j]==target:
+            print([i,j])
+
+output:-
+[0, 1]
+=====================================================================================================================
+text=input()
+print(text.title())                                  seniors drive question
+
+output:-
+i love python
+I Love Python

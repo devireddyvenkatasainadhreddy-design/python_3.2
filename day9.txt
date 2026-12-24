@@ -1,0 +1,287 @@
+##########################################  23/12/2026  ####################################################
+#########################################  File handling  #################################################
+##########################################  1.Write()  ####################################################
+file=open("student.txt","w")
+file.write("Name:viha\n")
+file.write("Age:21\n")                                         student.txt file is created
+file.write("course:python\n")
+file.close()
+print("Data saved successfully")
+
+output:-
+Data saved successfully
+=================================================================================================================
+############################################  2.Read()  ###########################################################
+file = open("student.txt", "r")
+print(file.read())
+file.close()
+
+output:-
+Name:viha
+Age:21
+course:python
+======================================================================================================================
+###############################################  Readline ############################################################
+file=open("student.txt","r")
+data=file.readlines()
+print(data)
+file.close
+
+output:-
+['Name:viha\n', 'Age:21\n', 'course:python\n']
+===================================================================================================================
+file=open("student.txt","r")
+data=file.readline()
+print(data)
+file.close()
+
+output:-
+Name:viha
+========================================================================================================================
+file=open("student.txt","a")
+file.write("city:Narasaraopet\n")                            updated in student.txt 
+file.close()
+print("added city")
+
+output:-
+added city
+==========================================================================================================================
+################################################   CSV file  ##############################################################
+import csv
+student=[
+    ["name","age","marks"],
+    ["viha",21,100],
+    ["chitty",22,90]
+]
+with open("student.csv","w",newline="") as file:
+    write=csv.writer(file)
+    write.writerows(student)                                Csv file is created
+print("csv file created")
+
+output:-
+csv file created
+==================================================================================================================
+import csv
+with open("student.csv","r") as file:
+    reader=csv.reader(file)
+    for row in reader:
+        print(row)
+
+output:-
+['name', 'age', 'marks']
+['viha', '21', '100']
+['chitty', '22', '90']
+=================================================================================================================
+##################################  EXception handling  #########################################################
+####################################  1.Try  ####################################################################
+try:
+    a=int(input("Enter the first number:"))
+    b=int(input("Enetr the second number:"))
+    result=a/b
+    print("result:",result)
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+except ValueError:
+    print("please enter number only")
+finally:
+    print("Program execution completed")
+
+output:-
+Enter the first number:40
+Enetr the second number:39
+result: 1.0256410256410255
+Program execution completed
+====================================================================================================================
+try:
+    age = int(input("Enter age: "))
+    if age < 18:
+        raise ValueError("You must be 18 or older!")
+except ValueError as e:
+    print("CUSTOM ERROR:", e)
+
+output:-
+Enter age: 21
+customised error
+Enter age: 4
+CUSTOM ERROR: You must be 18 or older!
+=========================================================================================================================
+age=int(input("enter your age:"))
+if age<18:
+    raise ValueError("age must be 18 or above")
+else:
+    print("you are eligible")
+
+output:-
+enter your age:40
+you are eligible
+=======================================================================================================================
+############################################  JSON  ##################################################################
+import json
+student={
+    "name":"viha",
+    "age":21,
+    "course":"python"
+}    
+data=json.dumps(student)
+print(data)
+
+output:-
+{"name": "viha", "age": 21, "course": "python"}
+===========================================================================================================================
+####################################### JSON using load  ##############################################################
+import json
+data='{"name": "viha", "age": 21, "course": "python"}'
+student=json.loads(data)
+print(student["name"])
+
+output:-
+viha
+=======================================================================================================================
+##################################  MATH library function ##############################################
+import math
+print(math.sqrt(25))
+print(math.factorial(5))
+print(math.ceil(4.2))
+print(math.floor(4.8))
+print(math.pi)
+
+output:-
+5.0
+120
+5
+4
+3.141592653589793
+=====================================================================================================
+##############################  Random libaray  ###########################################################
+import random
+number1=random.randint(1,100)
+number2=random.randint(1,100)            two random numbers
+print(number1,number2)
+
+output:-
+27 51
+==========================================================================================================
+import random
+number=random.randint(1, 100)                      single random numbers
+print("random number:",number)
+
+output:-
+random number: 86
+==========================================================================================================
+import random
+names = ["viha", "chitty", "pandu", "sai", "ram"]
+print(random.sample(names, 2))
+
+   (or)
+
+import random
+names = ["viha", "chitty", "pandu", "sai", "ram"]
+n=random.choice(names)
+m=random.choice(names)
+print(n,m)
+
+output:-
+['viha', 'Sai']
+chitty viha
+==================================================================================================================
+#############################33 guessing the number is same to random or not #################################
+import random
+n=int(input("Enter num b/w 1 to 10:"))
+def rnum(a):
+    num=random.randint(1,10)
+    print(num)
+    if num==a:
+        print("your assumption is correct🥳")
+    else:
+        print("your assumption is false☹️")
+rnum(n)
+
+output:-
+Enter num b/w 1 to 10:6
+10
+your assumption is false☹️
+
+Enter num b/w 1 to 10:3
+3
+your assumption is correct🥳
+===============================================================================================================
+######################################### USING RANDOM METHOD FOR ROCK PAPER SCISSORS ############################
+import random
+options=["rock","paper","scissors"]
+computer=random.choice(options)
+user=input("choose rock,paper or scissors:").lower()
+print("computer choice:",computer)
+print("you choice:",user)
+if user == computer:
+    print("its a tie!")
+elif user == "rock" and computer == "scissors":
+    print("you win!")
+elif user == "paper" and computer =="rock":
+    print("you win")
+elif user in options:
+    print("computer win")
+else:
+    print("Invalid choice")
+
+output:-
+choose rock,paper or scissors:paper
+computer choice: scissors
+you choice: paper
+computer win
+
+choose rock,paper or scissors:paper
+computer choice: rock
+you choice: paper
+you win
+====================================================================================================================
+###########################################  date and time  ###########################################################
+import datetime
+today=datetime.date.today()
+now=datetime.datetime.now()
+print("current date and time: ",now)
+print("Today's date:",today)
+
+output:-
+current date and time:  2026-12-23 15:36:40.081749
+Today's date: 2026-12-23
+====================================================================================================================
+import datetime
+today=datetime.date.today()
+now=datetime.datetime.now()
+print("current date and time: ",now)
+print("Today's date:",today.strftime("%d-%m-%Y"))
+
+output:-
+current date and time:  2026-12-23 15:47:57.988522
+Today's date: 23-12-2026
+======================================================================================================================
+###############################   Exception handling using calculator  ###############################################
+num1=int(input("enter number1:"))
+num2=int(input("enter number2:"))
+def cal(a,b):
+    print("addition:",a+b)
+    print("subtraction:",a-b)
+    print("multiplication:",a*b)
+    print("division:",a/b)
+    print("modulus:",a%b)
+    try:
+        if b==0:
+            print("undefined")
+    except ZeroDivisionError:
+        print("Cannot divide by zero")
+    except ValueError:
+        print("please enter number only")
+    finally:
+        print("Program execution completed")    
+cal(num1,num2)
+
+output:-
+enter number1:2
+enter number2:4
+addition: 6
+subtraction: -2
+multiplication: 8
+division: 0.5
+modulus: 2
+Program execution completed
+==========================================================================================================================

@@ -1,0 +1,449 @@
+##############################################   22/12/2026  ####################################################
+#######################################   Task  #################################################################
+for i in (1, 2, 3, 4, 5, 4, 3, 2, 1):
+    for k in (1, 2, 3, 4, 5):
+        if k <= i:
+            print(2 * k, end=" ")
+        elif k < 5:
+            print(end="  ")
+        else:
+            print(end="   ")
+
+    for k in (5, 4, 3, 2, 1):
+        if k <= i:
+            print(2 * k - 1, end=" ")
+        else:
+            print(end="  ")
+
+    print()
+
+output:-
+2                  1
+2 4              3 1
+2 4 6          5 3 1 
+2 4 6 8      7 5 3 1
+2 4 6 8 10 9 7 5 3 1
+2 4 6 8      7 5 3 1
+2 4 6          5 3 1
+2 4              3 1
+2                  1
+========================================================================================================================
+number = [2,4,6,8,10,12,14]
+k=3
+for i in range(len(number) - k +1):
+    total = 0
+    for j in range(i, i+k):
+
+        total += number[j]
+    print(total)
+
+output:-
+12
+18
+24
+30
+36
+======================================================================================================================
+##################################   Sliding window  #############################################################
+number=[2,4,6,8,10,12,14]
+k=3
+window_sum=sum(number[:k])
+print(window_sum)
+for i in range(k,len(number)):
+    window_sum=window_sum-number[i-k]+number[i]
+    print(window_sum)
+
+output:-
+12
+18
+24
+30
+36
+========================================================================================================================
+number = [2, 4, 6, 8, 10, 12, 14]
+k = 5
+window_sum = sum(number[:k])
+print(window_sum)
+
+for i in range(k, len(number)):
+    window_sum = window_sum - number[i-k] + number[i]
+    print(window_sum)
+
+output:-
+30
+40
+50
+=======================================================================================================================
+#########################################  Hash map  #############################################################
+class Hashmap:
+    def __init__(self):
+        self.size=10
+        self.table=[[] for _ in range(self.size)]
+    def hash_function(self,key):
+        return hash(key)%self.size
+    #insert a key
+    def insert(self,key,value):
+        index = self.hash_function(key)
+        for pair in self.table[index]:
+            if pair[0]==key:
+                pair[1]=value
+                return
+        self.table[index].append([key,value])
+            #search of key
+    def search(self,key):
+        index=self.hash_function(key)
+        for pair in self.table[index]:
+            if pair[0]==key:
+                return pair[1]
+            return "Key is not found"
+    #delete a key
+    def delete(self,key):
+        index=self.hash_function(key)
+        for pair in self.table[index]:
+            if pair[0]==key:
+                self.table[index].remove(pair)
+                print("key deleted")
+                return 
+            print("key not found")
+#display hash map
+    def display(self):
+        for bucket in self.table:
+            for pair in bucket:
+                print(pair[0],":",pair[1])
+h=Hashmap()
+#insert
+h.insert("name","viha")
+h.insert("age",21)
+h.insert("city","narasaraopet")
+#search
+print("hash map:")
+h.display()
+print("search",h.search("name"))
+#update
+h.insert("age",27)
+print("update age:",h.search("age"))
+#delete
+h.delete("city")
+print("after deletion:")
+h.display()
+
+output:-
+hash map:
+age : 21
+name : viha
+city : narasaraopet
+search viha
+update age: 27
+key deleted
+after deletion:
+age : 27
+name : viha
+=====================================================================================================
+###################################  Task  ####################################################
+n = 3
+for r in range(4 * n + 1):
+    for c in range(6 * n + 2):
+        a = r <= 3*n and c == 3*n - r or r >= n and c == 7*n + 1 - r    # /
+        b = r <= 3*n and c == 3*n + r + 1 or r >= n and c == r - n      # \
+        ch = "X" if a and b else "/" if a else "\\" if b else "-" if r in (n, 3*n) else " "
+        print(ch, end="")
+    print()
+
+output:-
+         /\         
+        /  \        
+       /    \       
+\-----/------\-----/
+ \   /        \   / 
+  \ /          \ /  
+   X            X   
+  / \          / \  
+ /   \        /   \ 
+/-----\------/-----\
+       \    /       
+        \  /        
+         \/       
+======================================================================================================================
+#######################################  Debuging ####################################################################3
+Wrong Code:-
+
+s="python"
+reverse=""
+for i in range(len(s)):
+    reverse = s[i]
+print(reverse)
+
+correct code:-
+
+s = "python"
+reverse = ""
+
+for i in range(len(s)):
+    reverse = s[i] + reverse
+
+print(reverse)
+========================================================================================================
+Wrong Code:-
+
+for i in range(1,10):
+    if i % 2 == 1:
+        print(i)
+
+correct code:-
+
+for i in range(1,10):
+    if i % 2 == 0:
+        print(i)
+=========================================================================================================
+Wrong Code:-
+
+number=[10,20,30,40,50]
+largest=0
+for num in number:
+    if num < largest:
+        largest = num
+    print(largest)
+
+correct code:-
+
+number = [10, 20, 30, 40, 50]
+largest = number[0]
+
+for num in number:
+    if num > largest:
+        largest = num
+
+print(largest)
+============================================================================================================
+Wrong Code:-
+
+s="programing"
+count=0
+for ch in s:
+    if ch in "aeiou":
+        count=1
+        print(count)
+
+correct code:-
+
+s="programing"
+count=0
+for ch in s:
+    if ch in "aeiou":
+        count+=1
+        print(count)
+=============================================================================================================
+Wrong Code:-
+
+s = "madam"
+if s== s[::-1]:
+    print("not a palindrome")
+else:
+    print("palindrome")
+
+correct code:-
+
+s = "madam"
+if s== s[::-1]:
+    print("palindrome")
+else:
+    print("not a palindrome")
+==============================================================================================================
+Wrong Code:-
+
+number=[10,20,30,40]
+largest=number[0]
+second = number[0]
+for num in number:
+    if num > largest:
+        largest=num
+    elif num > second:
+        second = num
+    print(second)
+
+correct code:-
+
+number=[10,20,30,40]
+largest=number[0]
+second = number[0]
+for num in number:
+    if num > largest:
+        second = largest    
+        largest=num
+    elif num > second:
+        second = num
+print(second)               
+=============================================================================================================
+#############################################   Optimization technique  ######################################
+s="python"
+reverse_str=lambda x:x[::-1]
+print(reverse_str(s))
+
+output:-
+nohtyp
+===============================================================================================================
+number=[10,20,30,40,50]
+second_largest=lambda num: sorted(set(num))[-2]
+print(second_largest(number))
+
+output:-
+40
+=====================================================================================================
+###############################  Fibonacci  ####################################################
+n = 10
+a, b = 0, 1
+
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+
+oupyt:-
+0 1 1 2 3 5 8 13 21 34 
+==============================================================================================================
+n = 10
+a, b = 0, 1
+i = 0
+
+while i < n:
+    print(a, end=" ")
+    a, b = b, a + b
+    i += 1
+
+oupyt:-
+0 1 1 2 3 5 8 13 21 34 
+====================================================================================================================
+####################################   Recursion  #################################################################
+def print_number(n):
+    if n == 6:
+        return
+    print(n)
+    print_number(n + 1)
+print_number(1)
+
+output:-
+1
+2
+3
+4
+5
+====================================================================================================================
+def print_number(n):
+    if n == 0:
+        return
+    print(n)
+    print_number(n - 1)
+print_number(5)
+
+output:-
+5
+4
+3
+2
+1
+==============================================================================================================
+def print_primes(n, limit):
+    if n > limit:
+        return
+    for i in range(2, n):
+        if n % i == 0:       
+            break
+    else:
+        print(n)
+    print_primes(n + 1, limit)
+
+print_primes(2, 20)
+
+output:-
+2
+3
+5
+7
+11
+13
+17
+19
+=================================================================================================================
+def factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+print(factorial(5))
+
+output:-
+120
+================================================================================================================
+number=[0,1,0,3,12]
+position = 0
+for i in range(len(number)):
+    if number[i] != 0:
+      number[position] = number[i]
+      position += 1
+while position<len(number):
+        number[position]=0
+        position += 1
+print(number)
+
+output:-
+[1, 3, 12, 0, 0]
+========================================================================================================================
+a = [2,2,1,1,1,2,2]
+
+max = 0
+b = 0
+
+for i in a:                           most repetition number
+    count = a.count(i)
+
+    if count > max:
+        max = count
+        b = i
+
+print("Majority Number:", b)
+print("Repeated Count:", max)
+
+output:-
+Majority Number: 2
+Repeated Count: 4
+==========================================================================================================================
+##############################################  Intersection  ##############################################################
+s={1,2,2,1}
+b={2,2}
+c=set()
+for i in s:
+    if i in b:                                 
+        c.add(i)
+print(c)
+
+
+(or)
+
+s = {1, 2, 2, 1}
+b = {2, 2}
+c = []
+
+for i in s:
+    if i in b:
+        c.append(i)
+
+print(c)
+
+output:-
+[2]
+======================================================================================================================
+s = "abcabccba"
+seen = set()
+left = 0
+maximum = 0
+for right in range(len(s)):
+    while s[right] in seen:
+        seen.remove(s[left])
+        left += 1
+    seen.add(s[right])                     
+    current_length = right - left + 1     
+    maximum = max(maximum, current_length)  
+print("Longest Substring Length:", maximum)
+
+output:-
+Longest Substring Length: 3
+=========================================================================================================================

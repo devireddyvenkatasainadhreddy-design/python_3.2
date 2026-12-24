@@ -1,0 +1,214 @@
+###############################################  21/12/2026  #################################################
+##############################################  Task  ########################################################
+# s = input("Enter a string: ")
+# for i in range(0, len(s), 2):
+#     ch = s[i]
+#     n = int(s[i+1])
+#     for j in range(n):
+#         print(ch.upper() if j % 2 == 0 else ch.lower(), end="")
+
+#    (or)
+# s = input("Enter a string: ")
+# i = 0
+# while i < len(s):
+#     ch = s[i].upper()
+#     i += 1
+#     num = ""
+#     while i < len(s) and s[i].isdigit():
+#         num += s[i]
+#         i += 1
+#     if num == "":
+#         num = "1"
+#     for j in range(int(num)):
+#         print(ch if j % 2 == 0 else ch.lower(), end="")
+
+#         (or)
+# s=input("Enter the string:")
+# result = ""
+# i = 0
+# while i < len(s):
+#     if s[i].isalpha():
+#         char = s[i]
+#         i += 1
+#         num = ""
+#         while i < len(s) and s[i].isdigit():
+#             num += s[i]
+#             i += 1
+#         count = int(num)
+#         for j in range(count):
+#             if j%2 == 0:
+#                 result += char.lower()
+#             else:
+#                 result += char.upper()
+# print("Output:",result)
+# output:-
+# Enter a string: A2B4C6
+# AaBbBbCcCcCc
+#==================================================================================================================
+#############################################  Coding problem  ####################################################
+# li=[10,25,35,40]
+# l=li[0]
+# for i in li:
+#     if i > l:
+#         l = i
+# print(l)
+
+# output:-
+# 40
+# ======================================================================================================================
+# number=[2,7,11,15]
+# target=9
+# for i in range(len(number)):            ------------------> for length
+#     for j in range(i + 1,len(number)):        
+#         if number[i]+number[j]==target:
+#             print([i,j])
+
+# output:-
+# [0, 1]
+# ======================================================================================================================
+# number=[15, 25, 35, 45]
+# l=35
+# for i in number:
+#     if l == i:
+#         l=i
+# print(l)
+
+# output:-
+# 35
+# ====================================================================================================================
+###############################   Two pointer #################################################################
+# number=[10,15,16,18,20]
+# n=len(number)
+# for i in range(n//2):
+#     number[i],number[n-1-i]=number[n-1-i],number[i]
+# print(number)
+
+# output:-
+# [20, 18, 16, 15, 10]
+# =====================================================================================================================
+# s = input("Enter the string:")
+# left = 0
+# right = len(s) - 1
+# is_palindrome = True
+# while left < right:
+#     if s[left] != s[right]:
+#         is_palindrome = False
+#         break
+#     left += 1
+#     right -= 1
+# print(is_palindrome)
+
+# output:-
+# Enter the string:sai
+# False
+# Enter the string:viha
+# False
+#========================================================================================================================
+##############################################  Task  ##################################################################
+# s = input("Enter a string: ")
+# result = ""
+# for i in s.split():
+#     result += i[::-1] + " "
+# print("Output:", result)
+
+# output:-
+# Enter a string: Good morning students
+# Output: dooG gninrom stneduts 
+# ====================================================================================================================
+# price = [7,1,5,3,6,4]
+# max_profit = 0
+# for i in range(len(price)):
+#     for j in range(i + 1, len(price)):
+#         profit = price[j] - price[i]
+#         if profit > max_profit:
+#             max_profit = profit
+# print("Maximum profit:",max_profit)
+
+# output:-
+# Maximum profit: 5
+# ===========================================================================================================================
+# class Solution(object):
+#     def maxProfit(self, prices):
+        
+
+    
+#         min_price = float('inf')                                    leet code 121 stock cell
+#         max_profit = 0
+
+#         for price in prices:
+#             if price < min_price:
+#                 min_price = price
+#             elif price - min_price > max_profit:
+#                 max_profit = price - min_price
+
+#         return max_profit
+# ==========================================================================================================================
+#################################################  Sorting  ###############################################################
+# num1=[1,2,3,0,0,0]
+# m = 3
+# num2=[2,5,6]
+# n = 3
+# numi = num1[:m] +num2
+# numi.sort()
+# print(numi)
+
+# output:-
+# [1, 2, 2, 3, 5, 6]
+# =======================================================================================================================
+# nums1 = [1, 2, 3, 0, 0, 0]
+# m = 3
+# nums2 = [2, 5, 6]
+# n = 3
+# i = m - 1
+# j = n - 1
+# k = m + n - 1
+# while j >= 0:
+#   if i >= 0 and nums1[i] > nums2[j]:
+#     nums1[k] = nums1[i]
+#     i -= 1
+#   else:
+#     nums1[k] = nums2[j]
+#     j -= 1
+#   k -= 1
+# print(nums1)
+
+# output:-
+# [1, 2, 2, 3, 5, 6]
+#=======================================================================================================
+# number=[1,1,2,2,3,4,4]
+# unique=[]
+# for num in number:
+#     if num not in unique:
+#         unique.append(num)
+# print(unique)
+
+#   (or)
+
+# number = [1, 1, 2, 2, 3, 4, 4]
+# print(list(dict.fromkeys(number)))
+
+# output:-
+# [1, 2, 3, 4]
+# ==========================================================================================================
+# number = [1, 1, 2, 2, 3, 4, 4]
+# i = 0
+# res = [number[0]]
+# for j in range(1, len(number)):
+#   if number[j] != number[i]:
+#     res += [number[j]]
+#     i = j
+# print(res)
+
+#   (or)
+
+# number = [1, 1, 2, 2, 3, 4, 4]
+
+# res = [number[0]]
+# for n in number:
+#     if n != res[-1]:
+#         res.append(n)
+#print(res)
+
+# output:-
+# [1, 2, 3, 4]
+# ===============================================================================================================

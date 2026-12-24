@@ -1,0 +1,359 @@
+###############################################   15/12/2026   ##################################
+ ########################################   if   ################################################
+age=20
+if age >= 18:
+    print("you are eligible to vote")
+output:-
+you are eligible to vote
+==================================================================================================
+age=16
+if age >= 18:
+  print("you are eligible to vote")
+output:-
+the output is space here
+==================================================================================================
+
+########################################   if-else   ########################################W
+rain=input("It is raining (True or False):")
+if rain == "true":
+   print("carry umbrella")
+else:
+   print("no need to carry")
+output:-
+It is raining (True or False):true
+carry umbrella
+====================================================
+hungry=input("It is raining (True or False):")
+if hungry == "true":
+  print("eat")
+else:
+   print("stay calm")
+output:-
+It is raining (True or False):false
+stay calm
+===========================================================
+marks=int(input("Enter your marks:"))
+if marks >= 35:
+    print("Pass")
+else:
+    print("Fail")
+
+output:-
+Enter your marks:95
+Pass
+=========================================================
+num=int(input("Enter your number:"))
+if num%2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+output:-
+Enter your number:39
+Odd
+===========================================================
+a=10
+b=5
+if a > b:
+    print("A is bigger")
+else:
+    print("B is bigger")
+
+output:-
+A is bigger
+===================================================================  
+a=int(input("Enter your number:"))
+b=int(input("Enter your number:"))
+if a > b:
+    print("A is bigger")
+else:
+    print("B is bigger")
+
+output:-
+Enter your number:10
+Enter your number:20
+B is bigger
+================================================================================== 
+
+password=input("Enter a string:")
+if len(password) >= 8:
+    print("Strong password")
+
+else:
+    print("Not strong")
+
+output:-
+Enter a string:sai
+ Not strong
+
+Enter a string:viharika
+Strong password
+==================================================================================
+
+##################################    elif     ##########################################3
+age=22
+if age < 13:
+    print("child")
+elif age < 20:
+    print("Teenage")
+elif age < 60:
+    print("Adult")
+else:
+    print("Senior citizen")
+
+output:-
+Adult
+============================================================================================
+age=int(input("Enter your age:"))
+if age < 13:
+    print("child")
+elif age < 20:
+    print("Teenage")
+elif age < 60:
+    print("Adult")
+else:
+    print("Senior citizen")
+
+output:-
+Enter your age:21
+Adult
+=============================================================================================
+marks=int(input("Enter your marks:"))
+if marks >= 85:
+    print("A Grade",",pass")
+elif marks >= 55:
+    print("B Grade",",pass")
+elif marks >= 35:
+    print("C Grade",",pass")
+else:
+    print("D Grade",",Fail")
+
+output:-
+Enter your marks:96
+A Grade ,pass
+========================================================================================================
+
+###################################   simple calculator   ###########################################################
+a=int(input("Enter a number:"))
+b=int(input("Enter a number:"))
+operator = '+'
+if operator == '+':
+    print("Add:",a+b)
+elif operator == '-':
+    print("Subtract:",a-b)
+elif operator == '*':
+    print("Multiply:",a*b)
+elif operator == '/':
+    print("Division:",a/b)
+else:
+    print("Invalid operator")
+
+output:-
+Enter a number:3
+Enter a number:5
+Add: 8   
+===============================================================================================================
+
+###################################### Match Cases #####################################################################
+choice=int(input("Enter your choice:"))
+match choice:
+    case 1:
+        print("Check balance")
+    case 2:
+         print("Withdraw money")
+    case 3:
+         print("Deposit money")
+    case 4:
+         print("exit")
+    case _:
+         print("Invalid choice")
+
+output:-
+Enter your choice:2
+Withdraw money
+=====================================================================================================================
+print("...............MENU...............")
+print("!.Biryani")
+print("2.Pulka")
+print("3.milmaker")
+print("4.chicken joint")
+choice=int(input("Enter your choice:"))
+match choice:
+    case 1:
+        print("Biryani is ordered")
+    case 2:
+        print("Pulka is ordered")
+    case 3:
+        print("milmaker is ordered")
+    case 4:
+        print("Chicken joint is ordered")
+    case _:
+        print("your item not in this menu")
+
+output:-
+!.Biryani
+2.Pulka
+3.milmaker
+4.chicken joint
+Enter your choice:4
+Chicken joint is ordered
+ ===========================================================================================================================
+
+###############################################       LOOPS     ##################################################
+
+########################################   FOR LOOPS   #################################################
+for i in range(4):
+    print("Good Morning")
+
+output:-
+Good Morning
+Good Morning
+Good Morning
+Good Morning
+===========================================================================================================================
+for i in range(1,4):
+    print(i)
+
+output:-
+1
+2
+3
+============================================================================================================================
+num=int(input("enter a number:"))
+for i in range(1,11):
+   print(num,"*",i,"=",num*i)
+
+output:-
+enter a number:3
+3 * 1 = 3
+3 * 2 = 6
+3 * 3 = 9
+3 * 4 = 12
+3 * 5 = 15
+3 * 6 = 18
+3 * 7 = 21
+3 * 8 = 24
+3 * 9 = 27
+3 * 10 = 30
+=======================================================================================================================
+
+################################################# Patterns ##################################################################3
+for i in range(1, 6):
+    print("*" * i)
+
+output:-
+*
+**
+***
+****
+*****
+=========================================================================================================================
+for i in range(6,0,-1):
+    print("*" * i)
+
+output:-
+******
+*****
+****
+***
+*
+=========================================================================================================================
+for i in range(5):
+    print(" * * * * *")
+
+output:-
+ * * * * *
+ * * * * *
+ * * * * *
+ * * * * *
+ * * * * *
+====================================================================================================================
+for i in range(1, 6):
+    for j in range(1,i+1):
+        print(j,end=" ")
+    print()
+
+output:-
+1 
+1 2 
+1 2 3 
+1 2 3 4 
+1 2 3 4 5 
+====================================================================================================================
+for i in range(5,0,-1):
+    for j in range(1,i+1):
+        print(j,end=" ")
+    print()
+
+output:-
+1 2 3 4 5 
+1 2 3 4 
+1 2 3 
+1 2 
+1 
+=========================================================================================================================
+for i in range (1, 5):
+    print(" " * (4 - i) + "*" * i)
+
+output:-
+   *
+  **
+ ***
+****
+=====================================================================================================================
+for i in range (1, 5):
+       print(" " * (4 - i) + "* " * i)
+
+output:-
+   * 
+  * * 
+ * * * 
+* * * * 
+=============================================================================================================================
+for i in range(1,5):
+    if i == 1 or i == 4:
+        print("1 2 3 4")
+    else:
+        print("1     4")
+
+output:-
+1 2 3 4
+1     4
+1     4
+1 2 3 4
+==============================================================================================================================
+for i in range(1,5):
+    if i == 1 or i == 4:
+        print("* * * *")
+    else:
+        print("*     *")
+
+output:-
+* * * *
+*     *
+*     *
+* * * *
+===============================================================================================================================
+number=list(range(1, 16))
+print("  ",end="")
+for i in range(1, 6):
+    print(i,end=" ")
+print()
+for i in range(15,10,-1):
+    print(i,end="")
+    print("  " * 10,end="")
+    print(16 - i)
+    print("  ",end="")
+
+for i in range(11, 16):
+    print(i, end=" ")
+
+output:-
+  1 2 3 4 5 
+15                    1
+  14                    2
+  13                    3        this is not correct
+  12                    4
+  11                    5
+  11 12 13 14 15 
+ ==============================================================================================================================

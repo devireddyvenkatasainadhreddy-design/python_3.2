@@ -1,0 +1,550 @@
+###########################################  16/12/2026   #################################
+# ########################################  While Loop  #######################################
+# i = 1
+# while i <= 5:
+#     print("hi mohan sir")
+#     i = i + 1
+
+#output:-
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# ==============================================================================================
+# i = 1
+# while i <= 5:
+#     print("hi mohan sir")
+#     i += 1
+
+#output:-
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# hi mohan sir
+# ==============================================================================================
+# i = 1
+# while i <= 10:
+#     print(i)
+#     i += 1
+
+#output:-
+# 1              
+# 2              
+# 3              
+# 4              
+# 5
+# 6
+# 7
+# 8
+# 9
+# 10
+# ===============================================================================================
+# i = 2
+# while i <= 20:
+#  print(i)
+#  i += 2
+
+#output:-
+# 2
+# 4
+# 6
+# 8
+# 10
+# 12
+# 14
+# 16
+# 18
+# 20
+# =================================================================================================
+# #######################################   Task   #################################################
+# for i in range(1, 6):
+#     for j in range(5 - i):
+#         print(" ",end="")
+#     for k in range(1, i+1):
+#         print(k, end=" ")
+    
+#     print()
+
+#output:-
+#     1 
+#    1 2 
+#   1 2 3 
+#  1 2 3 4 
+# 1 2 3 4 5 
+# ==================================================================================================
+
+
+# for i in range(1, 6):
+#     for j in range(5 - i):
+#         print(" ",end=" ")
+#     for k in range(1, i+1):
+#         print(k, end=" ")
+#     for l in range(i - 1,0,-1):
+#         print(l,end=" ")
+#     print()
+
+#output:-
+#         1 
+#       1 2 1 
+#     1 2 3 2 1 
+#   1 2 3 4 3 2 1 
+# 1 2 3 4 5 4 3 2 1 
+# =======================================================================================================
+
+
+# for i in range(1, 6):
+#     print(" "*(5-i),end="")
+#     for j in range(1,i+1):
+#         print(j,end="")
+#     for k in range(i-1,0,-1):
+#         print(k, end="")
+    
+#     print()
+
+#output:-
+#     1
+#    121
+#   12321
+#  1234321
+# 123454321
+# ==========================================================================================================
+# av = 5
+# x=int(input("how many candyes you want?:"))
+# i = 1
+# while i <= x:
+#     if i > av:
+#         break
+#     print("candy")
+#     i += 1
+# print("bye")
+
+#output:-
+# how many candyes you want?:4
+# candy
+# candy
+# candy
+# candy
+# bye
+# ===========================================================================================================
+# for i in range(1,11):
+#     if i == 5:
+#          continue
+#     print(i)
+
+#output:-
+# 1
+# 2
+# 3
+# 4
+# 6
+# 7
+# 8
+# 9
+# 10
+# ==============================================================================================================
+# for i in range(1, 100):
+#     if i%3==0 or i%5==0:
+#         continue
+#     print(i)
+
+#output:-
+# 1
+# 2
+# 4
+# 7
+# 8
+# 11
+# 13
+# 14
+# 16
+# 17
+# 19
+# 22
+# 23
+# 26
+# 28
+# 29
+# 31
+# 32
+# 34
+# 37
+# 38
+# 41
+# 43
+# 44
+# 46
+# 47
+# 49
+# 52
+# 53
+# 56
+# 58
+# 59
+# 61
+# 62
+# 64
+# 67
+# 68
+# 71
+# 73
+# 74
+# 76
+# 77
+# 79
+# 82
+# 83
+# 86
+# 88
+# 89
+# 91
+# 92
+# 94
+# 97
+# 98
+# =============================================================================================================
+# ##########################################  Pass   ###########################################################
+# for i in range(1,6):
+#     if i ==3:
+#         pass
+#     print(i)
+
+#output:-   
+# 1
+# 2
+# 3
+# 4
+# 5
+# ===============================================================================================================
+# ###################################   Strings   ################################################
+# name='sai'
+# college='tec college'
+# city='jonnalagadda'                         single code     
+# print(name)
+# print(college)
+# print(city)
+
+#output:-
+# sai
+# tec college
+# jonnalagadda
+# =============================================================================================
+name="sai"
+# college="tec college"
+# city="jonnalagadda"                            Double code                               
+# print(name)
+# print(college)
+# print(city)
+
+#output:-
+# sai
+# tec college
+# jonnalagadda
+# ============================================================================================
+# name='"sai"'
+# college='"tec college"'
+# city='"jonnalagadda"'                              Triple code 
+# print(name)
+# print(college)
+# print(city)
+
+#output:-
+# "sai"
+# "tec college"
+# "jonnalagadda"
+# ==============================================================================================
+# name='mohan'
+# college='tec college'
+# city='jonnalagadda'                               
+# print(name[1])                                    string indexing
+# print(college)
+# print(city)
+
+#output:-
+# o
+# tec college
+# jonnalagadda
+# ==============================================================================================
+# name='sai'
+# college='tec college'
+# city='jonnalagadda'                               
+# print(name[0])
+# print(college)
+# print(city)
+
+# name='sai'
+# college='tec college'
+# city='jonnalagadda'                               
+# print(name[1])
+# print(college)
+# print(city)
+
+# name='sai'
+# college='tec college'
+# city='jonnalagadda'                               
+# print(name[-1])
+# print(college)
+# print(city)
+
+# college='Tirumala engineering college'
+# print(college[8])
+
+#output:-
+# s
+# tec college
+# jonnalagadda
+# a
+# tec college
+# jonnalagadda
+# i
+# tec college
+# jonnalagadda
+# ================================================================================================
+# ###################################   String Slicing   #################################################
+# name='sai'
+# college='Tirumala engineering college'
+# city='jonnalagadda'                               
+# print(name)
+# print(college[2:6])
+# print(city[4:8])
+# print(college[ : ])
+
+#output:-
+# sai
+# ruma
+# alag
+# Tirumala engineering college
+# =======================================================================================================
+# name='sai'
+# college='Tirumala engineering college'
+# city='jonnalagadda'                               
+# print(name)
+# print(college[4:-15])
+# print(city[4:8])
+
+# output:-
+# sai
+# mala engi
+# alag
+# ==============================================================================================================
+# name='mohan'
+# college='Tirumala engineering college'
+# city='jonnalagadda'  
+# name[0]='R'                                                    Immutable                     
+# print(name)                                We cant modify
+# print(college[2:6])
+# print(city[4:8])
+
+# output:-
+# Traceback (most recent call last):
+#   File "C:\Users\User\Desktop\python_pro\day3.py", line 316, in <module>
+#     name[0]='R'                                                    #Immutable
+#     ~~~~^^^
+# ===============================================================================================================
+# name='mohan'
+# college='Tirumala engineering college'
+# city='jonnalagadda'         
+# new_name="R"+name[1:]                      By using slicing maked as mutable
+# print(new_name)
+# print(college[2:6])                        we cant modify original string
+# print(city[4:8])
+
+# output:-
+# Rohan
+# ruma
+# alag
+# ====================================================================================================================
+# #############################################   string methods   ############################################
+# name='mohan'
+# print(name.upper())
+
+# output:-
+# MOHAN
+# =======================================================================================================
+# name='MOHAN'
+# print(name.lower())
+
+# output:-
+# mohan
+# =======================================================================================================
+# name='         python           is easy'                 remove spaces at beginning and ending
+# print(name.strip())
+
+# output:-
+# python           is easy
+# =======================================================================================================
+# message = "i love python"
+# new_message=message.replace("love","hate")
+# print(new_message)
+
+# output:-
+# i hate python
+# =======================================================================================================
+# n = "i love python"
+# m=n.split(" ")
+# print(m)
+
+# a = "123"
+# b=a.split(" ")
+# print(b)
+
+# output:-
+# ['i', 'love', 'python']
+# ['123']
+# =======================================================================================================
+# a=['i', 'am', 'a', 'good', 'boy']
+# b=" ".join(a)
+# print(b)
+
+# output:-
+# i am a good boy
+# =====================================================================================================
+# name="mohan"
+# age=27
+# print(f"my name is {name}")
+# print(f"my age is {age}")
+
+# output:-
+# my name is mohan
+# my age is 27
+# =======================================================================================
+# name=input("Enter your name:")
+# age=int(input("Enter your age"))
+# print(f"my name is {name}")
+# print(f"my age is {age}")
+
+# output:-
+# Enter your name:viha
+# Enter your age21
+# my name is viha
+# my age is 21
+# ========================================================================================
+# #######################   Character Traversal using loops   ##############################
+# world ="Sairam" 
+# for ch in world:
+#     print(ch)
+
+# output:-
+# S
+# a
+# i
+# r
+# a
+# m
+# ===========================================================================================
+# world ="Sairam" 
+# for i in range(len(world)):
+#     print(i,world[i])
+
+# output:-
+# 0 S
+# 1 a
+# 2 i
+# 3 r
+# 4 a
+# 5 m
+# =====================================================================================
+# name="sai nadh reddy"
+# count=0
+# for i in name:
+#     if i=='a' or i=='e' or i=='i' or i=='o' or i=='u':  (or)  if ch in "aeiou":
+#         count=count+1
+# print("The no.of vowels in the string:",count)
+
+# output:-
+# The no.of vowels in the string: 4
+# ==========================================================================================
+# name="mohan"
+# count=0
+# for i in name:
+#     if i=='a' or i=='e' or i=='i' or i=='o' or i=='u':  
+#         count=count+1
+# print("The no.of vowels in the string:",count)
+
+# output:-
+# The no.of vowels in the string: 2
+# ============================================================================================
+# world="sherubhai"
+# reverse=" "
+# for ch in world:                                     reverse a string
+#     reverse = ch+ reverse
+# print(reverse)
+
+# output:-
+# iahburehs
+# ===================================================================================================
+# ####################################   Palindrome   ################################################
+# world=input("enter a string:")
+# reverse=""
+# for ch in world:                                      
+#     reverse = ch+ reverse
+# print("The reverse of the string:",reverse)                using reversing
+# if world == reverse:
+#     print("palindrome")
+# else:
+#     print("not palindrome")
+
+# output:-
+# enter a string:sai
+# The reverse of the string: ias
+# not palindrome
+# ===================================================================================================
+# name=input("Enter a string:")
+# reverse=name[::-1]
+# print("The reverse of the string is:",reverse)                using slicing
+# if name==reverse:
+#     print("The string is palindrome")
+# else:
+#     print("The string is not palindrome")
+
+# output:-
+# Enter a string:madam
+# The reverse of the string is: madam
+# The string is palindrome
+# ==================================================================================================
+# word="swiss"
+# for ch in word:
+#     if word.count(ch)==1:                                      non repeating letter
+#         print("first non-repeating char:",ch)
+#         break
+
+# output:-
+# first non-repeating char: w
+# ============================================================================================
+# word="swiss"
+# for ch in word:
+#     print(ch,"appears",word.count(ch),"times")
+
+# output:-
+# s appears 3 times
+# w appears 1 times
+# i appears 1 times
+# s appears 3 times
+# s appears 3 times
+# =================================================================================================
+# word="swiss"
+# for ch in word:
+#     if word.count(ch)==3:                                   
+#         print(ch)
+
+# output:-
+# s
+# s
+# s
+# =======================================================================================================
+# a=["h","e","l","l","o"]
+# a.reverse()                   reverse a list 
+# print(a)
+
+# output:-
+# ['o', 'l', 'l', 'e', 'h']
+# ======================================================================================================
+# a = [[1, 2, 3], [8, 9, 4], [7, 6, 5]]
+# for i in a:
+#     print(*i)
+
+# output:-
+# 1 2 3
+# 8 9 4
+# 7 6 5

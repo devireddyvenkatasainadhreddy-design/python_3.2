@@ -1,0 +1,165 @@
+###################################### 14/12/2026   #############################################################
+name=input("enter your name:")
+age=int(input("enter your age:"))
+m1=int(input("enter subject 1 marks:"))
+m2=int(input("enter subject 2 marks:"))
+m3=int(input("enter subject 3 marks:"))
+total=m1+m2+m3
+average=total/3
+print("=======================================")
+print("student name:",name)
+print("age:",age)
+print("total marks:",total)
+print("average:",average)
+if average>=35:
+   print("Result:PASS")
+else:
+   print("Result:FAIL")
+
+output:-
+enter your name:sai
+enter your age:21
+enter subject 1 marks:97
+enter subject 2 marks:93
+enter subject 3 marks:85
+=======================================
+student name: sai
+age: 21
+total marks: 275
+average: 91.66666666666667
+Result:PASS
+====================================================================================================================
+print("hello student")
+
+print("AIML")
+
+print("TEC")
+
+print("Jonnalagadda")
+
+output:-
+hello student
+AIML
+TEC
+Jonnalagadda
+================================================================================================================
+
+print("AIML","Jonnalagadda","TEC")
+
+output:-
+AIML Jonnalagadda TEC
+===================================================================================================================
+if 10 > 5:
+   print("10 is greater")
+
+output:-
+10 is greater
+
+================================================================================================================
+
+name="sai"
+age=21
+marks=85
+print(marks)
+
+output:-
+85
+=========================================================
+
+name="sai"
+age=21
+height=5.8
+is_student=True
+print(type(name))
+
+print(type(age))
+
+print(type(height))
+
+print(type(is_student))
+
+output:-
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+========================================================
+name=input("enter your name:")
+
+print("welcome",name)
+
+output:-
+welcome sai
+=========================================
+a=20
+b=30
+print(a+b)
+
+print(a-b)
+
+print(a*b)
+
+print(b/a)
+
+print(b%a)
+
+print(a//b)
+
+
+print(a==b)
+print(a>=b)
+print(a<=b)
+print(a!=b)
+
+output:-
+50
+-10
+600
+1.5
+10
+0
+False
+False
+True
+True
+=============================================
+a=10
+print("intial value :",a)
+
+a+=10
+print("after=+ :",a)
+
+print("after=-:",a)
+
+output:-
+intial value : 10
+after=+ : 20
+after=-: 20
+==================================================
+a=10
+print("intial value:",a)
+
+a-=10
+print("after -=:",a)
+
+print("after =-:",a)
+
+output:-
+intial value: 10
+after -=: 0
+after =-: 0
+=====================================================
+a=20
+b=5
+print(a>5 and b<10)
+print(a>5 or b<10)
+
+print(not(a>5))
+
+print(a<5 and b>10)
+
+output:-
+True
+True
+False
+False
